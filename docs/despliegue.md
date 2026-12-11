@@ -28,7 +28,7 @@ Esta guía publica la API Laravel en Railway y la web React en Vercel. La API us
 | `QUEUE_CONNECTION` | `sync` |
 | `LOG_LEVEL` | `warning` |
 
-No pongas valores reales de producción en el repositorio. Railway ejecutará las migraciones y el seeder antes de cada despliegue; el seeder usa `firstOrCreate` y conserva los registros existentes mientras crea los ejemplos si faltan.
+No pongas valores reales de producción en el repositorio. En Railway, abre el servicio de la API y configura `Settings → Deploy → Pre-deploy Command` con `php artisan migrate --force && php artisan db:seed --force`. Así se aplican migraciones y se crean los datos de ejemplo antes de desplegar. El seeder usa `firstOrCreate` y conserva los registros que ya existen. Si necesitas ejecutar una migración manual, conecta con `railway ssh` al servicio de la API y ejecuta `php artisan migrate --force`.
 
 5. En **Settings → Networking**, genera un dominio público. El contenedor escucha HTTP en el puerto `8080`; usa ese puerto como destino si Railway lo solicita.
 6. Copia la URL HTTPS generada y úsala como `APP_URL`.
