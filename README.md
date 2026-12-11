@@ -4,9 +4,9 @@ API REST de Rumbo: registra postulaciones, autentica cuentas y mantiene los dato
 
 [Probar Rumbo](https://job-tracker-web-gamma-six.vercel.app) · [Estado de la API](https://job-tracker-api-production-050afef4.up.railway.app/up) · [Portafolio](https://leandrorubio-73456.github.io/portafolio/proyectos/rumbo.html)
 
-## Qué resuelve
+## Qué hace
 
-La API recibe las acciones de la interfaz web y aplica validación y autorización antes de guardar cada postulación. Una cuenta solo puede consultar y modificar sus propios registros.
+La API recibe las acciones de la interfaz web y aplica validación y autorización antes de guardar cada postulación. Cada cuenta solo puede consultar y modificar sus propios registros.
 
 ## Endpoints
 
@@ -25,23 +25,18 @@ Laravel 13 · PHP 8.4 · Sanctum · MySQL · Pest · Docker con Laravel Sail.
 
 ## Desarrollo local
 
-Requiere Docker Desktop con integración WSL. Para levantar la API:
+Requiere Docker Desktop con integración WSL.
 
 ```bash
 cp .env.example .env
 ./vendor/bin/sail up -d
 ./vendor/bin/sail artisan key:generate
 ./vendor/bin/sail artisan migrate --seed
-```
-
-La API queda en `http://localhost:8000`. La interfaz está en el repositorio [job-tracker-web](https://github.com/LeandroRubio-73456/job-tracker-web); sigue su README para ejecutarla.
-
-Para ejecutar las pruebas de la API:
-
-```bash
 ./vendor/bin/sail test
 ```
 
+La API queda en `http://localhost:8000`. La interfaz está en [job-tracker-web](https://github.com/LeandroRubio-73456/job-tracker-web).
+
 ## Despliegue
 
-La API pública está alojada en Railway. La guía de despliegue y sus variables están en [docs/despliegue.md](docs/despliegue.md).
+La guía de despliegue y sus variables están en [docs/despliegue.md](docs/despliegue.md).
