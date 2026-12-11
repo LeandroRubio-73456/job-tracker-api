@@ -10,7 +10,7 @@ API REST para registrar y seguir oportunidades laborales. Sirve los datos y prot
 </p>
 
 <p align="center">
-  Demo pública: pendiente de despliegue · <a href="docs/">Documentación</a>
+  Demo pública: pendiente de despliegue · <a href="docs/despliegue.md">Guía de despliegue</a> · <a href="docs/">Documentación</a>
 </p>
 
 ## Contexto
